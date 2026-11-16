@@ -1,0 +1,1 @@
+print("Hello, Python!") # this is the syntax of printing
