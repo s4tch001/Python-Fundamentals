@@ -8,7 +8,7 @@ round_history = {
     'User': [],
     'Computer': []
 }
-moves = ['rock', 'paper', 'scissors']
+moves = ('rock', 'paper', 'scissors')
 
 print('------------------------------------------------')
 print('-------------- Rock Paper Scissors -------------')
